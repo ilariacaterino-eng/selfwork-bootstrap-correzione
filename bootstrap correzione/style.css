@@ -1,0 +1,70 @@
+
+.header-bg{
+    background-image: linear-gradient(transparent, black), url(./media/cinema.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    height: 30vh;
+}
+.recensioni{
+    font-size: 17px;
+}
+img{
+    height: 250px;
+    object-fit: cover;
+}
+ul{
+    list-style-type: none;
+    padding-left: 0;
+    margin-bottom: 0;
+}
+.footer-custom li {
+    margin-bottom: 10px;
+    text-align: center; 
+}
+/* .footer-custom li i {
+    margin-left: 8px;
+} */
+.bi-instagram{
+    margin-left: 8px;
+} 
+.bi-facebook{
+    margin-left: 11px;
+}
+.bi-discord{
+    margin-left: 26px;
+}
+.footer-custom{
+    padding-top: 40px;
+    padding-bottom: 40px;
+}
+
+@media (min-width: 992px) {
+    .navbar-fissa-lg {
+        position: fixed;
+        top: 0;
+        right: 0;
+        left: 0;
+        z-index: 1030; 
+    }
+    .header-bg {
+        height: 100vh;
+    }
+    .recensioni{
+        font-size: 25px;
+    }
+    img{
+        height: 450px;
+    }
+    .footer-custom {
+        height: 20vh;
+        padding-top: 0;
+        padding-bottom: 0;
+    }
+    .footer-custom li {
+        text-align: left; /* Opzionale: rimette il testo a sinistra su PC se preferisci */
+        margin-bottom: 5px;
+    }
+  
+}
+

@@ -1,0 +1,169 @@
+<!DOCTYPE html> 
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BlogCinema</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <!-- CDN BOOTSTRAP -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+    <!-- STYLE CUSTOM -->
+    <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+    <nav class="navbar navbar-expand-lg bg-dark navbar-dark navbar-fissa-lg">
+        <div class="container-fluid justify-content-between justify-content-lg-center">
+
+            <a class="navbar-brand me-lg-5" href="#">BlogCinema</a>
+
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div class="collapse navbar-collapse flex-lg-grow-0" id="navbarSupportedContent">
+                <ul class="navbar-nav mx-lg-2 mb-2 mb-lg-0">
+                    <li class="nav-item p-2">
+                        <a class="nav-link" aria-current="page" href="#">Home</a>
+                    </li>
+                    <li class="nav-item p-2">
+                        <a class="nav-link" href="#">Chi siamo</a>
+                    </li>
+                    <li class="nav-item p-2">
+                        <a class="nav-link" href="#">Contattaci</a>
+                    </li>
+                     <li class="nav-item p-2">
+                        <a class="nav-link" href="#">Eventi</a>
+                    </li>
+                </ul>    
+
+                <form class="d-flex" role="search">
+                    <input class="form-control me-2 ms-4" type="search" placeholder="Search" aria-label="Search"/>
+                    <button class="btn btn-outline-warning" type="submit">Search</button>
+                </form>
+            </div>
+        </div>
+    </nav>
+    <header class="header-bg d-flex flex-column justify-content-center align-items-center text-center text-white">
+        <h1 class="display-2 fw-bold p-4">BlogCinema</h1>
+        <p class="display-9">Il grande schermo raccontato da veri appassionati</p>
+    </header>
+    
+
+
+<main class="container">
+    <!-- correzione qui -->
+     <div class="row text-center">
+         <div class="col-12">
+             <h2 class="display-6 p-2 pt-3 fw-bold">Film in evidenza</h2>
+             <p class=" recensioni p-3">Scopri le nostre ultime recensioni divise per genere</p>
+         </div>
+    </div>
+
+
+    <div class="row justify-content-center text-center text-md-start">
+        <!-- film fantascienza -->
+        <div class="col-10 col-md-4 mx-auto mb-5">
+            <div class="card h-100 shadow-sm">
+                <a href="https://www.rottentomatoes.com/"><img src="./media/interstellar.jpg" class="card-img-top" alt="Locandina film Fantascienza"></a>
+                <div class="card-body d-flex flex-column">
+                    <span class="badge bg-primary align-self-start mb-2">Fantascienza</span>
+                    <h5 class="card-title fw-bold">Interstellar</h5>
+                    <p class="card-text text-muted flex-grow-1">Un viaggio spettacolare attraverso lo spazio e il tempo, alla ricerca di una nuova casa per l'umanità tra buchi neri e dimensioni ignote.</p>
+                    <a href="#" class="btn btn-outline-dark mt-3">Leggi la recensione</a>
+                </div>
+            </div>
+        </div>
+
+        <!-- film thriller -->
+        <div class="col-10 col-md-4 mx-auto mb-5">
+            <div class="card h-100 shadow-sm">
+                <a href="https://www.rottentomatoes.com/"><img src="./media/inception.jpg" class="card-img-top" alt="Locandina film Thriller"></a>
+                <div class="card-body d-flex flex-column">
+                    <span class="badge bg-danger align-self-start mb-2">Thriller</span>
+                    <h5 class="card-title fw-bold">Inception</h5>
+                    <p class="card-text text-muted flex-grow-1">Un ladro professionista che estrae segreti dalle menti delle persone attraverso i sogni viene incaricato di compiere l'operazione inversa: innestare un'idea.</p>
+                    <a href="#" class="btn btn-outline-dark mt-3">Leggi la recensione</a>
+                </div>
+            </div>
+        </div>
+
+        <!-- film animazione -->
+        <div class="col-10 col-md-4 mx-auto mb-5">
+            <div class="card h-100 shadow-sm">
+                <a href="https://www.rottentomatoes.com/"><img src="./media/spirited-away.jpg" class="card-img-top" alt="Locandina film Animazione"></a>
+                     <div class="card-body d-flex flex-column">
+                    <span class="badge bg-warning text-dark align-self-start mb-2">Animazione</span>
+                    <h5 class="card-title fw-bold">Spirited Away</h5>
+                    <p class="card-text text-muted flex-grow-1">Il capolavoro dello Studio Ghibli che segue la piccola Chihiro in un viaggio incantato e misterioso all'interno di un mondo popolato da spiriti e divinità.</p>
+                    <a href="#" class="btn btn-outline-dark mt-3">Leggi la recensione</a>
+                </div>
+            </div>
+
+        </div>
+    </div>
+</main>
+
+
+<!-- form -->
+<section class="container">
+    <div class="row justify-content-center">
+        <div class="col-12 text-center">
+            <h2 class="display-6 p-3">Lavora con noi</h2>
+        </div>
+
+        <div class="col-9 col-md-4 mb-4">
+            <form class="">
+                <div class="mb-3">
+                    <label for="exampleInputEmail1" class="form-label">Email address    
+                    </label>
+                    <input type="email" class="form-control" id="exampleInputEmail1" aria-describedby="emailHelp">
+                    <div id="emailHelp" class="form-text">Non condivideremo la tua email con nessuno
+                    </div>
+                </div>
+                <div class="mb-3">
+                    <label for="exampleInputPassword1" class="form-label">Password</label>
+                    <input type="password" class="form-control" id="exampleInputPassword1">
+                 </div>
+                <div class="mb-3 form-check">
+                    <input type="checkbox" class="form-check-input" id="exampleCheck1">
+                    <label class="form-check-label" for="exampleCheck1">Ricordami</label>
+                 </div>
+                 <div class="d-flex justify-content-center">
+                     <button type="submit" class="btn btn-outline-dark ">Invia</button>
+
+                 </div>
+            </form>
+
+        </div>
+    </div>
+</section>
+
+
+<!-- footer -->
+ <footer class="container-fluid bg-dark">
+    <div class="row justify-content-around footer-custom align-items-center">
+
+        <div class="col-12 col-md-3 text-white d-flex justify-content-center">
+            <p>Lorem, ipsum dolor sit amet consectetur adipisicing elit. Nihil vero esse nulla non provident, dolore ullam culpa quidem assumenda veritatis fugit?</p>
+        </div>
+        <div class="col-6 col-md-3 text-white d-flex justify-content-center">
+            <ul>
+                <li>P.iva 33333333333</li>
+                <li>Tizio Caio</li>
+                <li>BlaBlaBla</li>
+            </ul>
+        </div>
+         <div class="col-6 col-md-3 text-white d-flex justify-content-center">
+            <ul>
+                <li>Instagram <i class="bi bi-instagram"></i></li>
+                <li>Facebook <i class="bi bi-facebook"></i></li>
+                <li>Discord <i class="bi bi-discord"></i></li>
+            </ul>
+        </div>
+    </div>
+ </footer>
+
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+</body>
+</html>
